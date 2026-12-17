@@ -9,6 +9,7 @@ A menu-driven console application for adding, viewing, searching, updating and d
 | **Name** | Fahad Abbasi |
 | **Internship** | C++ Developer (December 2026) |
 | **Company** | Devixo Tech |
+| **Repository** | [cpp-student-management-system](https://github.com/fahaadabbasi12-stack/cpp-student-management-system) |
 
 ## Features
 
@@ -86,6 +87,13 @@ Fahad Abbasi
 ### Prerequisites
 
 A C++ compiler such as `g++` or `clang++`. On macOS, install the Command Line Tools with `xcode-select --install`.
+
+### Clone
+
+```bash
+git clone https://github.com/fahaadabbasi12-stack/cpp-student-management-system.git
+cd cpp-student-management-system
+```
 
 ### Compile
 
